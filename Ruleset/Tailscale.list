@@ -4,9 +4,11 @@ DOMAIN-SUFFIX,ts.net
 
 # --- Tailscale DERP relay IPs (auto-generated below, do not edit) ---
 # ams - Amsterdam
+IP-CIDR,176.58.93.27/32,no-resolve
 IP-CIDR,176.58.93.147/32,no-resolve
 IP-CIDR,176.58.93.154/32,no-resolve
 IP-CIDR,176.58.93.248/32,no-resolve
+IP-CIDR6,2a00:dd80:3c::343/128,no-resolve
 IP-CIDR6,2a00:dd80:3c::3d5/128,no-resolve
 IP-CIDR6,2a00:dd80:3c::807/128,no-resolve
 IP-CIDR6,2a00:dd80:3c::b09/128,no-resolve
