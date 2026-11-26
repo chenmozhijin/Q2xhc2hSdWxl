@@ -71,13 +71,6 @@ IP-CIDR,205.147.105.78/32,no-resolve
 IP-CIDR6,2403:2500:8000:1::5fb/128,no-resolve
 IP-CIDR6,2403:2500:8000:1::e9a/128,no-resolve
 IP-CIDR6,2403:2500:8000:1::ef6/128,no-resolve
-# hnl - Honolulu
-IP-CIDR,208.72.155.133/32,no-resolve
-IP-CIDR,208.83.233.233/32,no-resolve
-IP-CIDR,208.83.234.151/32,no-resolve
-IP-CIDR6,2001:19f0:c000:c564:5400:4ff:fe26:2ba8/128,no-resolve
-IP-CIDR6,2001:19f0:c000:c586:5400:4ff:fe26:2ba6/128,no-resolve
-IP-CIDR6,2001:19f0:c000:c591:5400:4ff:fe26:2c5f/128,no-resolve
 # iad - Ashburn
 IP-CIDR,5.161.218.233/32,no-resolve
 IP-CIDR,178.156.134.232/32,no-resolve
