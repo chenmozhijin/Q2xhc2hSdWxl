@@ -841,6 +841,7 @@ rules:
   - "DOMAIN,console.tailscale.com,🚀 节点选择"
   - "DOMAIN,tailscale.com,🚀 节点选择"
   - "DOMAIN,wwwv2.tailscale.com,🚀 节点选择"
+  - "DOMAIN,login.tailscale.com,🚀 节点选择"
   - "RULE-SET,Tailscale,🎯 全球直连"
   - "RULE-SET,BanAD,🛑 广告拦截"
   - "RULE-SET,BanProgramAD,🍃 应用净化"
