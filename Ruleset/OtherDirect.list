@@ -155,3 +155,6 @@ DOMAIN-SUFFIX,deepseek.com
 
 # > HIKARI FIELD
 DOMAIN,store.hikarifield.co.jp
+
+# AIHUB
+DOMAIN-SUFFIX,aihub.dog
